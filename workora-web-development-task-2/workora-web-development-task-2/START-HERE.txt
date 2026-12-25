@@ -1,0 +1,114 @@
+WORKORA TASK KIT
+Web Development - Task 2 of 7: Responsive Landing Page
+============================================================================
+
+WHAT THIS TASK IS ABOUT
+-----------------------
+You will lay out a landing page for a made-up cafe, Kettle Lane, so that it
+works from a 360 pixel phone to a 1440 pixel screen: a header that becomes a
+menu, a hero, feature cards and plan cards, with Grid, Flexbox and media
+queries, visible keyboard focus, and a small JavaScript sign that says
+whether the cafe is open. Then you publish it.
+
+IN THIS KIT
+-----------
+- START-HERE.txt
+    This guide. Read it first.
+- 2-kettle-lane-guide.pdf
+    What you will build, mobile first, the widths that matter from 360 to
+    1440 pixels, a header that turns into a menu, Grid for the hero,
+    auto-fit cards, equal-height plan cards, fluid type with clamp(), focus
+    styles and reduced motion, an open-now sign in JavaScript, step-by-step
+    help for every TODO, testing at three widths, publishing and the README.
+- starter/
+    The page to build on: index.html (done), style.css (the looks are done;
+    the layout is TODOs 1 to 5), hours.js (the opening hours: TODOs 6 and
+    7), main.js (the page, with TODO 8, the Menu button), images/, check.mjs
+    (node check.mjs), serve.mjs (node serve.mjs) and README.md (fill it in
+    for GitHub).
+
+HOW TO WORK THROUGH IT
+----------------------
+1.  Read 2-kettle-lane-guide.pdf up to "Get the starter running".
+2.  Start the starter with node serve.mjs and open the page: it has colours
+    but no layout yet. Run node check.mjs: 5 of the 24 checks pass at the
+    start.
+3.  In style.css, write the layout: header, hero, features, plans, then
+    focus and motion (TODOs 1 to 5).
+4.  In hours.js, write toMinutes, isOpen and statusText (TODOs 6 and 7); in
+    main.js, the Menu button (TODO 8).
+5.  Test the page at 360, 768, 1024 and 1440 pixels wide and with the
+    keyboard, using the test plan.
+6.  Fill in README.md, push the project to GitHub and turn on GitHub Pages
+    (or deploy it on Netlify).
+
+WHAT TO HAND IN
+---------------
+- Your GitHub repository link and the live address of the page (GitHub Pages
+  or Netlify). Put the live address at the top of README.md as well.
+- Make your GitHub repository public and turn on GitHub Pages, then open
+  both links in a private (incognito) window before you submit. If either
+  shows "404", the reviewer cannot open it either.
+
+QUICK CHECK BEFORE YOU SUBMIT
+-----------------------------
+[ ] node check.mjs passes all 24 checks.
+[ ] The page works from 360 to 1440 pixels wide, with no sideways scrolling.
+[ ] Links and buttons show keyboard focus, and the Menu button works with a
+    keyboard.
+[ ] README.md has the live address, a screenshot and what you learned.
+
+TRUSTED PLACES TO LOOK THINGS UP
+--------------------------------
+- MDN: Using media queries
+    https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Media_queries/Using
+    Rules that apply from a given width up, and how to write them mobile
+    first.
+- MDN: Basic concepts of flexbox
+    https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Flexible_box_layout/Basic_concepts
+    Rows that wrap, gap, and lining items up: the layout of the skills list.
+- MDN: Basic concepts of grid layout
+    https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Grid_layout/Basic_concepts
+    Columns, fr, repeat() and minmax(): the layout of the project cards.
+- MDN: clamp()
+    https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/clamp
+    A size between a smallest and a largest value that grows with the
+    screen, as the h1 does.
+- MDN: aria-expanded
+    https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Attributes/aria-expanded
+    Telling screen readers whether the menu a button controls is open or
+    closed.
+- MDN: :focus-visible
+    https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/:focus-visible
+    Showing a clear outline for keyboard users without bothering mouse
+    users.
+- MDN: prefers-reduced-motion
+    https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion
+    Turning movement down for people who asked their system for less motion.
+- MDN: Date.prototype.getDay()
+    https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/getDay
+    The day of the week as a number, 0 for Sunday, as HOURS uses it.
+- Chrome DevTools: Device mode
+    https://developer.chrome.com/docs/devtools/device-mode
+    Trying a page at a phone width, such as 360 pixels, without a phone.
+- GitHub Docs: Configuring a publishing source
+    https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
+    Deploy from a branch: the main branch and the root folder, as the guide
+    shows.
+- Netlify Docs: Create deploys
+    https://docs.netlify.com/deploy/create-deploys/
+    Another way to publish: drag the folder onto Netlify, or connect the
+    repository.
+
+PLEASE NOTE
+-----------
+- The starter needs Node.js 20 or newer for its small web server and its
+  checks; the page itself runs in any modern browser. There are no npm
+  packages to install.
+- This task has no data file: Kettle Lane, its address and its prices are
+  made up for practice.
+
+----------------------------------------------------------------------------
+Workora made these files for internship practice. The people, patients,
+companies and events in them are made up. You may keep your finished work in
+your portfolio.
